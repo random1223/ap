@@ -1,0 +1,15 @@
+name: Deploy to Cloudflare
+
+on:
+  push:
+    branches:
+      - main
+      - tmp
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Cloudflare deploy hook
+        run: |
+          curl -X POST "https://api.cloudflare.com/client/v4/workers/builds/deploy_hooks/005c1b9e-a2b8-4086-bea6-3c82488b9d60"
