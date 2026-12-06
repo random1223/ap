@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About — Application Production</title>
   <meta name="description" content="Application Production is a technology company." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
@@ -19,6 +22,9 @@
         <a href="services.html" class="nav-link">Services</a>
         <a href="about.html" class="nav-link active">About</a>
       </nav>
+      <div class="nav-cta">
+        <a href="contact.html" class="nav-contact-link">Contact</a>
+      </div>
       <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -27,55 +33,67 @@
 
   <section class="page-hero">
     <div class="container">
-      <div class="section-tag">About</div>
-      <h1 class="page-hero-title">Application Production.</h1>
-      <p class="page-hero-sub">A technology company. We work with the complexity of modern systems so that the organisations we support do not have to.</p>
+      <p class="page-hero-tag">About</p>
+      <h1 class="page-hero-title">A technology company<br>with a long view.</h1>
+      <p class="page-hero-sub">We work at the intersection of complex technical problems and the organisations that need them resolved — with the kind of rigour and patience that lasting work requires.</p>
     </div>
   </section>
 
-  <!-- OVERVIEW -->
+  <!-- WHO WE ARE -->
   <section class="section">
-    <div class="container two-col">
-      <div class="two-col-text">
+    <div class="container split">
+      <div class="split-text">
         <div class="section-tag">Who We Are</div>
         <h2 class="section-title-left">Technology,<br>taken seriously.</h2>
-        <p class="body-text">We believe that good technology asks more of itself than simply working. It should be thoughtful in its design, honest in its limitations, and robust enough to remain useful as the world around it changes.</p>
-        <p class="body-text" style="margin-top:1rem;">That conviction shapes every aspect of how we operate — from the first conversation about a problem through to the systems that eventually carry it forward.</p>
+        <p class="body-text">We believe that good technology asks more of itself than simply working. It should be thoughtful in its design, honest in its limitations, and durable enough to remain useful as the context around it changes.</p>
+        <p class="body-text" style="margin-top:16px;">That conviction shapes everything — from the first conversation about a problem through to the systems that eventually carry it forward, long after the work of building them is done.</p>
       </div>
-      <div class="two-col-visual">
-        <div class="about-values-grid">
-          <div class="about-value-card">
+      <div class="split-visual">
+        <div class="values-grid">
+          <div class="value-card">
             <h4>Thoughtful</h4>
-            <p>Every decision is considered in the context of what it means over time, not just immediately.</p>
+            <p>Every decision is considered in the context of what it means over time, not only in the moment it is made.</p>
           </div>
-          <div class="about-value-card">
+          <div class="value-card">
             <h4>Honest</h4>
-            <p>We say what we mean and mean what we say — in assessments, in timelines, and in the work itself.</p>
+            <p>We say what we mean, in assessments and in timelines. Including the parts that are harder to say.</p>
           </div>
-          <div class="about-value-card">
+          <div class="value-card">
             <h4>Durable</h4>
-            <p>We build for longevity. The systems we produce are designed to remain sound as requirements evolve.</p>
+            <p>The systems we produce are designed to remain sound as requirements evolve and conditions shift.</p>
           </div>
-          <div class="about-value-card">
+          <div class="value-card">
             <h4>Grounded</h4>
-            <p>We stay close to the practical realities of what technology can and cannot do — no more, no less.</p>
+            <p>We stay close to the practical realities of what technology can and cannot do — and do not pretend otherwise.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- STATEMENT -->
+  <div class="statement-block">
+    <div class="container">
+      <p class="statement-text">Technology is most valuable when it <strong>recedes into the background</strong> — when the people depending on it no longer have to think about it. Getting to that point requires deliberate choices, careful thinking, and a willingness to prioritise what lasts over what is merely convenient.</p>
+    </div>
+  </div>
+
   <!-- PERSPECTIVE -->
   <section class="section section-alt">
     <div class="container">
       <div class="section-header">
-        <div class="section-tag">Perspective</div>
-        <h2 class="section-title">What we believe<br>about technology.</h2>
+        <div class="section-tag">Our Perspective</div>
+        <h2 class="section-title">What we believe<br>about this work.</h2>
       </div>
-      <div class="story-block">
-        <p>Technology is most valuable when it recedes into the background — when the people depending on it no longer have to think about it. Getting to that point requires careful thought, deliberate choices, and a willingness to prioritise what lasts over what is merely convenient.</p>
-        <p>We are drawn to the problems that sit at the edges of what technology can clearly solve. The ones where the requirements are complex, the constraints are real, and the margin for shallow thinking is small. These are the problems that reward genuine investment in understanding before action.</p>
-        <p>The organisations we work with operate across a range of sectors and scales. What they share is an expectation that the technology in their world will simply work — and a recognition that achieving that takes more than enthusiasm.</p>
+      <div class="split" style="align-items:start; gap:72px;">
+        <div>
+          <p class="body-text">We are drawn to the problems that sit at the edges of what technology can clearly solve. The ones where requirements are complex, constraints are real, and the margin for shallow thinking is small. These are the problems that reward genuine investment in understanding before action — where the temptation to move quickly carries the highest cost.</p>
+          <p class="body-text" style="margin-top:16px;">The organisations we work with operate across a range of sectors and scales. What they share is an expectation that the technology in their world will simply work — and a recognition that achieving that takes considerably more than enthusiasm or pace.</p>
+        </div>
+        <div>
+          <p class="body-text">We do not measure the quality of our work by how quickly it shipped. We measure it by how well it holds up — by whether, six months or two years after delivery, the system in question is still doing what it was built to do, without the people depending on it having to think about it.</p>
+          <p class="body-text" style="margin-top:16px;">That standard requires discipline at every stage. It requires honesty about what is and is not achievable. And it requires a willingness to slow down when slowing down is the right decision — which, in our experience, it often is.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -91,7 +109,7 @@
         <div class="principle-card">
           <div class="principle-num">01</div>
           <h3>Clarity before action.</h3>
-          <p>We do not begin work until the problem is understood. Ambiguity at the start of anything produces compounding costs at every stage that follows.</p>
+          <p>We do not begin work until the problem is understood. Ambiguity at the outset produces compounding costs at every stage that follows.</p>
         </div>
         <div class="principle-card">
           <div class="principle-num">02</div>
@@ -101,17 +119,17 @@
         <div class="principle-card">
           <div class="principle-num">03</div>
           <h3>Security is foundational.</h3>
-          <p>Protecting the integrity of systems and the data within them is not an afterthought. It is a property that must be present from the beginning.</p>
+          <p>Protecting the integrity of systems and the information within them is not an afterthought. It is a property that must be present from the beginning.</p>
         </div>
         <div class="principle-card">
           <div class="principle-num">04</div>
           <h3>Built to last.</h3>
-          <p>Technology that works today but becomes a liability tomorrow is not a success. We measure quality by how well something holds up, not how quickly it shipped.</p>
+          <p>Technology that works today but becomes a liability tomorrow is not a success. Quality is measured by how well something holds up — not by how quickly it was delivered.</p>
         </div>
         <div class="principle-card">
           <div class="principle-num">05</div>
           <h3>Honest about limits.</h3>
-          <p>We know what we are good at and we are clear about where our expertise ends. The right answer is sometimes to say so.</p>
+          <p>We know what we are good at. We are equally clear about where our expertise ends — and the right answer is sometimes to say so.</p>
         </div>
         <div class="principle-card">
           <div class="principle-num">06</div>
@@ -128,30 +146,34 @@
       <div class="section-header">
         <div class="section-tag">Where We Work</div>
         <h2 class="section-title">The contexts we know.</h2>
+        <p class="section-sub">We bring depth of understanding to the environments in which we operate — not just technical competence, but genuine familiarity with what those environments require.</p>
       </div>
-      <div class="verticals-grid">
-        <div class="vertical-card">
+      <div class="sectors-grid">
+        <div class="sector-card">
           <h3>Organisations</h3>
-          <p>Technology that supports the operational realities of organisations — the systems, processes, and interfaces through which work actually gets done.</p>
+          <p>Technology that supports the operational realities of organisations — the systems, processes, and interfaces through which work actually gets done and value is delivered to the people depending on it.</p>
         </div>
-        <div class="vertical-card">
+        <div class="sector-card">
           <h3>Technology</h3>
-          <p>Work that sits at the core of technology-led endeavours — the kind of systems where the technology itself is the product, and the standards that apply are accordingly high.</p>
+          <p>Work that sits at the core of technology-led endeavours — where the technology itself is the product, and the standards that apply are accordingly uncompromising.</p>
         </div>
-        <div class="vertical-card">
-          <h3>Education</h3>
-          <p>Technology designed around the particular rhythms and responsibilities of learning — where reliability, accessibility, and clarity carry additional weight.</p>
+        <div class="sector-card">
+          <h3>Institutions</h3>
+          <p>Technology designed around the particular rhythms and responsibilities of institutional contexts — where reliability, accessibility, and care for the people being served carry additional and irreducible weight.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="cta-banner">
-    <div class="container cta-inner">
+  <div class="cta-band">
+    <div class="container cta-band-inner">
       <h2>Get in touch.</h2>
-      <p>Reach us at <a href="mailto:contact@applicationproduction.com" style="color:rgba(255,255,255,.85);text-decoration:underline;">contact@applicationproduction.com</a></p>
+      <div class="cta-band-right">
+        <span class="cta-band-email">We welcome enquiries</span>
+        <a href="mailto:contact@applicationproduction.com" class="cta-band-email-link">contact@applicationproduction.com</a>
+      </div>
     </div>
-  </section>
+  </div>
 
   <footer class="footer">
     <div class="container footer-grid">
@@ -159,7 +181,7 @@
         <a href="index.html" class="nav-logo">
           <span class="logo-wordmark">Application Production</span>
         </a>
-        <p class="footer-tagline">Technology, applied.</p>
+        <p class="footer-tagline">Technology, purposefully applied.</p>
         <p class="footer-contact"><a href="mailto:contact@applicationproduction.com">contact@applicationproduction.com</a></p>
       </div>
       <div class="footer-col">
@@ -170,10 +192,10 @@
       </div>
       <div class="footer-col">
         <h5>Services</h5>
-        <a href="services.html#web">Web Systems</a>
-        <a href="services.html#mobile">Mobile Applications</a>
-        <a href="services.html#edtech">Education Technology</a>
-        <a href="services.html#api">Infrastructure &amp; Systems</a>
+        <a href="services.html#platforms">Digital Platforms</a>
+        <a href="services.html#experiences">Connected Experiences</a>
+        <a href="services.html#institutional">Institutional Systems</a>
+        <a href="services.html#infrastructure">Core Infrastructure</a>
       </div>
       <div class="footer-col">
         <h5>Legal</h5>

@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Services — Application Production</title>
   <meta name="description" content="Application Production works across a broad range of technology disciplines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
@@ -19,6 +22,9 @@
         <a href="services.html" class="nav-link active">Services</a>
         <a href="about.html" class="nav-link">About</a>
       </nav>
+      <div class="nav-cta">
+        <a href="contact.html" class="nav-contact-link">Contact</a>
+      </div>
       <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -27,22 +33,22 @@
 
   <section class="page-hero">
     <div class="container">
-      <div class="section-tag">Services</div>
+      <p class="page-hero-tag">Services</p>
       <h1 class="page-hero-title">Areas of focus.</h1>
-      <p class="page-hero-sub">Our work spans a range of technology disciplines. What connects them is an insistence on quality, longevity, and fitness for purpose.</p>
+      <p class="page-hero-sub">Our work spans a range of technology disciplines. What connects them is an insistence on quality, longevity, and genuine fitness for purpose.</p>
     </div>
   </section>
 
-  <!-- WEB -->
-  <section class="section service-section" id="web">
-    <div class="container two-col reverse">
-      <div class="two-col-text">
+  <!-- PLATFORMS -->
+  <section class="section service-section" id="platforms">
+    <div class="container split">
+      <div class="split-text">
         <div class="service-num">01</div>
-        <h2 class="section-title-left">Web Systems</h2>
-        <p class="body-text">The web sits at the centre of how most organisations operate, communicate, and serve the people who depend on them. Our work in this space concerns the systems that make that possible — the platforms, interfaces, and connected services that organisations rely upon day to day.</p>
-        <p class="body-text" style="margin-top:1rem;">Whether the need is internal or external, simple or complex, we approach web technology with the same attention to what makes it genuinely useful over time.</p>
+        <h2 class="section-title-left">Digital Platforms</h2>
+        <p class="body-text">The interconnected systems through which organisations operate are rarely simple. They accumulate complexity over time, integrate with adjacent systems they did not anticipate, and are relied upon in ways that extend far beyond their original scope.</p>
+        <p class="body-text" style="margin-top:16px;">Our work in this area concerns the entire life of these systems — not just their initial construction, but their coherence, their resilience under real conditions, and their capacity to evolve without losing integrity.</p>
       </div>
-      <div class="two-col-visual">
+      <div class="split-visual">
         <div class="service-visual service-visual-blue">
           <div class="sv-window">
             <div class="sv-topbar"><span></span><span></span><span></span></div>
@@ -63,16 +69,16 @@
     </div>
   </section>
 
-  <!-- MOBILE -->
-  <section class="section section-alt service-section" id="mobile">
-    <div class="container two-col">
-      <div class="two-col-text">
+  <!-- EXPERIENCES -->
+  <section class="section section-alt service-section" id="experiences">
+    <div class="container split reverse">
+      <div class="split-text">
         <div class="service-num">02</div>
-        <h2 class="section-title-left">Mobile Applications</h2>
-        <p class="body-text">Mobile technology has changed where and how people engage with the systems around them. Our work in this area is about meeting people where they are — with software that is considered in its design, dependable in its operation, and suited to the conditions in which it is actually used.</p>
-        <p class="body-text" style="margin-top:1rem;">We approach mobile across the range of environments and device types that organisations and their users inhabit.</p>
+        <h2 class="section-title-left">Connected Experiences</h2>
+        <p class="body-text">Technology that reaches people — wherever they are, on the devices they carry — introduces a different set of demands. The environment is variable. The expectations of the people using it are high. The tolerance for failure is low.</p>
+        <p class="body-text" style="margin-top:16px;">We approach this space with particular attention to what it feels like to depend on a piece of technology in the moments that actually matter — and what it takes to make that dependable, consistently and over time.</p>
       </div>
-      <div class="two-col-visual">
+      <div class="split-visual">
         <div class="service-visual service-visual-green">
           <div class="sv-phone">
             <div class="sv-phone-notch"></div>
@@ -91,16 +97,16 @@
     </div>
   </section>
 
-  <!-- EDTECH -->
-  <section class="section service-section" id="edtech">
-    <div class="container two-col reverse">
-      <div class="two-col-text">
+  <!-- INSTITUTIONAL -->
+  <section class="section service-section" id="institutional">
+    <div class="container split">
+      <div class="split-text">
         <div class="service-num">03</div>
-        <h2 class="section-title-left">Education Technology</h2>
-        <p class="body-text">Education has its own particular demands on technology — demands that generic solutions rarely meet well. The responsibilities involved are specific, the people affected are often in formative stages, and the need for reliability is especially high.</p>
-        <p class="body-text" style="margin-top:1rem;">Our work in this area reflects that understanding. We engage with educational technology as a distinct field, not simply as an application of patterns developed elsewhere.</p>
+        <h2 class="section-title-left">Institutional Systems</h2>
+        <p class="body-text">Some organisational contexts place demands on technology that go beyond ordinary commercial considerations. Where the population being served is broad and varied, where the consequences of failure carry additional weight, and where the responsibility to get things right is especially acute, the standard of care required is correspondingly high.</p>
+        <p class="body-text" style="margin-top:16px;">We engage with these contexts as a distinct domain — one that rewards deep understanding of the environment, not just technical competence applied generically.</p>
       </div>
-      <div class="two-col-visual">
+      <div class="split-visual">
         <div class="service-visual service-visual-purple">
           <div class="sv-edu-cards">
             <div class="sv-edu-card">
@@ -128,33 +134,43 @@
   </section>
 
   <!-- INFRASTRUCTURE -->
-  <section class="section section-alt service-section" id="api">
-    <div class="container two-col">
-      <div class="two-col-text">
+  <section class="section section-alt service-section" id="infrastructure">
+    <div class="container split reverse">
+      <div class="split-text">
         <div class="service-num">04</div>
-        <h2 class="section-title-left">Infrastructure &amp; Systems</h2>
-        <p class="body-text">Beneath every application and interface lies a layer of systems on which everything else depends. This is where the least visible and most consequential decisions are made — about how data moves, how access is controlled, how load is managed, and how failures are contained.</p>
-        <p class="body-text" style="margin-top:1rem;">We take this layer seriously because the organisations that depend on these systems cannot afford for it to be otherwise.</p>
+        <h2 class="section-title-left">Core Infrastructure</h2>
+        <p class="body-text">Beneath every visible system lies a layer of infrastructure on which everything else depends. It is here that the most consequential decisions are made — about data, access, resilience, and what happens when things do not go as expected.</p>
+        <p class="body-text" style="margin-top:16px;">This work demands a particular kind of discipline: the kind that prioritises correctness over convenience, that anticipates failure modes before they become incidents, and that holds the integrity of the whole above the interests of any individual component.</p>
       </div>
-      <div class="two-col-visual">
+      <div class="split-visual">
         <div class="service-visual service-visual-teal">
           <div class="sv-api">
-            <div class="sv-api-line"><span class="sv-method get">GET</span><span class="sv-path">/api/v1/resources</span></div>
-            <div class="sv-api-line"><span class="sv-method post">POST</span><span class="sv-path">/api/v1/records</span></div>
-            <div class="sv-api-line"><span class="sv-method put">PUT</span><span class="sv-path">/api/v1/records/:id</span></div>
-            <div class="sv-api-line"><span class="sv-method del">DELETE</span><span class="sv-path">/api/v1/records/:id</span></div>
+            <div class="sv-api-line"><span class="sv-method get">GET</span><span class="sv-path">/v1/resources</span></div>
+            <div class="sv-api-line"><span class="sv-method post">POST</span><span class="sv-path">/v1/records</span></div>
+            <div class="sv-api-line"><span class="sv-method put">PUT</span><span class="sv-path">/v1/records/:id</span></div>
+            <div class="sv-api-line"><span class="sv-method del">DEL</span><span class="sv-path">/v1/records/:id</span></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="cta-banner">
-    <div class="container cta-inner">
-      <h2>Get in touch.</h2>
-      <p>Reach us at <a href="mailto:contact@applicationproduction.com" style="color:rgba(255,255,255,.85);text-decoration:underline;">contact@applicationproduction.com</a></p>
+  <!-- STATEMENT -->
+  <div class="statement-block">
+    <div class="container">
+      <p class="statement-text">Across every area we work in, the question we return to is the same: <strong>will this still be the right answer in five years?</strong> If we cannot answer that confidently, we have not yet thought hard enough.</p>
     </div>
-  </section>
+  </div>
+
+  <div class="cta-band">
+    <div class="container cta-band-inner">
+      <h2>Enquire about our work.</h2>
+      <div class="cta-band-right">
+        <span class="cta-band-email">Get in touch</span>
+        <a href="mailto:contact@applicationproduction.com" class="cta-band-email-link">contact@applicationproduction.com</a>
+      </div>
+    </div>
+  </div>
 
   <footer class="footer">
     <div class="container footer-grid">
@@ -162,7 +178,7 @@
         <a href="index.html" class="nav-logo">
           <span class="logo-wordmark">Application Production</span>
         </a>
-        <p class="footer-tagline">Technology, applied.</p>
+        <p class="footer-tagline">Technology, purposefully applied.</p>
         <p class="footer-contact"><a href="mailto:contact@applicationproduction.com">contact@applicationproduction.com</a></p>
       </div>
       <div class="footer-col">
@@ -173,10 +189,10 @@
       </div>
       <div class="footer-col">
         <h5>Services</h5>
-        <a href="services.html#web">Web Systems</a>
-        <a href="services.html#mobile">Mobile Applications</a>
-        <a href="services.html#edtech">Education Technology</a>
-        <a href="services.html#api">Infrastructure &amp; Systems</a>
+        <a href="services.html#platforms">Digital Platforms</a>
+        <a href="services.html#experiences">Connected Experiences</a>
+        <a href="services.html#institutional">Institutional Systems</a>
+        <a href="services.html#infrastructure">Core Infrastructure</a>
       </div>
       <div class="footer-col">
         <h5>Legal</h5>
