@@ -153,23 +153,14 @@ h1, h2, h3, h4, h5 {
   flex-shrink: 0;
 }
 
-.logo-mark {
-  width: 36px;
-  height: 36px;
-  border-radius: 8px;
-  background: linear-gradient(135deg, var(--blue) 0%, var(--indigo) 100%);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 800;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  letter-spacing: .5px;
-}
-.logo-name {
-  font-size: 16px;
-  font-weight: 600;
+.logo-wordmark {
+  font-size: 17px;
+  font-weight: 700;
   color: var(--gray-900);
+  letter-spacing: -0.02em;
+}
+.footer .logo-wordmark {
+  color: #fff;
 }
 
 .nav-links {
@@ -568,7 +559,6 @@ h1, h2, h3, h4, h5 {
   padding-bottom: 48px;
   border-bottom: 1px solid rgba(255,255,255,.08);
 }
-.footer-brand .nav-logo .logo-name { color: #fff; }
 .footer-tagline { margin-top: 12px; font-size: .875rem; line-height: 1.6; color: var(--gray-500); }
 .footer-contact { margin-top: 8px; font-size: .875rem; }
 .footer-contact a { color: var(--gray-500); }
