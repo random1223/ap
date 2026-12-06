@@ -8,10 +8,9 @@
 (function setCopyrightYear() {
   const year = new Date().getFullYear();
   const text = `\u00A9 ${year} Application Production. All rights reserved.`;
-
-  // Footer bottom paragraph — covers index, services, about, contact
-  document.querySelectorAll('.footer-bottom p, #footer-year-privacy, #footer-year-terms')
-    .forEach(el => { el.textContent = text; });
+  document.querySelectorAll('.footer-bottom p').forEach(el => {
+    el.textContent = text;
+  });
 })();
 
 
@@ -36,55 +35,11 @@
     hamburger.setAttribute('aria-expanded', open);
   });
 
-  // Close on outside click
   document.addEventListener('click', (e) => {
     if (!hamburger.contains(e.target) && !navLinks.contains(e.target)) {
       navLinks.classList.remove('open');
       hamburger.setAttribute('aria-expanded', false);
     }
-  });
-})();
-
-
-/* ---- Contact form submit (client-side demo handler) ---- */
-(function contactForm() {
-  const form    = document.getElementById('contactForm');
-  const success = document.getElementById('formSuccess');
-  if (!form) return;
-
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-
-    // Basic validation
-    const required = form.querySelectorAll('[required]');
-    let valid = true;
-    required.forEach(field => {
-      field.style.borderColor = '';
-      if (!field.value.trim() || (field.type === 'checkbox' && !field.checked)) {
-        field.style.borderColor = 'var(--red)';
-        valid = false;
-      }
-    });
-    if (!valid) {
-      const first = form.querySelector('[required]:invalid, [style*="red"]');
-      if (first) first.focus();
-      return;
-    }
-
-    // Simulate submission
-    const btn = form.querySelector('button[type="submit"]');
-    btn.textContent = 'Sending…';
-    btn.disabled = true;
-
-    setTimeout(() => {
-      form.style.display = 'none';
-      if (success) success.style.display = 'block';
-    }, 900);
-  });
-
-  // Clear error state on input
-  form.querySelectorAll('input, select, textarea').forEach(field => {
-    field.addEventListener('input', () => { field.style.borderColor = ''; });
   });
 })();
 
@@ -110,7 +65,7 @@
 
   const style = document.createElement('style');
   style.textContent = `
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .5s ease, transform .5s ease; }
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity .45s ease, transform .45s ease; }
     .reveal.visible { opacity: 1; transform: none; }
   `;
   document.head.appendChild(style);
