@@ -1,5 +1,5 @@
 {
-  "name": "applicationproduction-site",
+  "name": "ap",
   "main": "src/index.js",
   "compatibility_date": "2026-12-05",
   "assets": {
